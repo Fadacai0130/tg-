@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>隐私政策 - TG下载助手</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Microsoft YaHei', sans-serif;
+            line-height: 1.8;
+            color: #333;
+            background: #f5f5f5;
+        }
+        
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 40px 20px;
+            background: white;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        
+        header {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 60px 20px;
+            text-align: center;
+            margin: -40px -20px 40px -20px;
+        }
+        
+        h1 {
+            font-size: 36px;
+            margin-bottom: 10px;
+        }
+        
+        .update-date {
+            font-size: 14px;
+            opacity: 0.9;
+        }
+        
+        h2 {
+            color: #667eea;
+            font-size: 24px;
+            margin: 40px 0 20px 0;
+            padding-bottom: 10px;
+            border-bottom: 2px solid #667eea;
+        }
+        
+        h3 {
+            color: #555;
+            font-size: 18px;
+            margin: 25px 0 15px 0;
+        }
+        
+        p, li {
+            margin-bottom: 15px;
+            color: #555;
+        }
+        
+        ul {
+            padding-left: 30px;
+        }
+        
+        .highlight {
+            background: #fff3cd;
+            padding: 20px;
+            border-left: 4px solid #ffc107;
+            margin: 20px 0;
+        }
+        
+        .section {
+            margin-bottom: 40px;
+        }
+        
+        footer {
+            margin-top: 60px;
+            padding-top: 30px;
+            border-top: 1px solid #ddd;
+            text-align: center;
+            color: #999;
+            font-size: 14px;
+        }
+        
+        a {
+            color: #667eea;
+            text-decoration: none;
+        }
+        
+        a:hover {
+            text-decoration: underline;
+        }
+        
+        .icon {
+            display: inline-block;
+            margin-right: 8px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>隐私政策</h1>
+        <p class="update-date">最后更新: 2026年1月16日</p>
+    </header>
+
+    <div class="container">
+        <div class="section">
+            <h2>📋 概述</h2>
+            <p>欢迎使用TG下载助手（以下简称"本扩展"）。我们非常重视您的隐私保护和个人信息安全。本隐私政策旨在向您说明本扩展如何收集、使用、存储和保护您的信息。</p>
+            
+            <div class="highlight">
+                <strong>重要声明:</strong> 本扩展承诺不收集、不上传、不分享您的任何个人隐私信息。所有操作均在您的本地设备上完成。
+            </div>
+        </div>
+
+        <div class="section">
+            <h2>🔍 我们收集的信息</h2>
+            
+            <h3>1. 本地存储的信息</h3>
+            <p>本扩展仅在您的浏览器本地存储以下信息:</p>
+            <ul>
+                <li><strong>复制历史记录:</strong> 您复制过的Telegram消息链接列表</li>
+                <li><strong>用户设置:</strong> 您的个人偏好设置（如是否显示通知、历史记录上限等）</li>
+                <li><strong>时间戳:</strong> 链接复制的时间记录，用于显示"多久前复制"</li>
+            </ul>
+            
+            <h3>2. 我们不收集的信息</h3>
+            <ul>
+                <li>❌ 不收集您的个人身份信息（姓名、邮箱、电话等）</li>
+                <li>❌ 不收集您的Telegram账号信息</li>
+                <li>❌ 不收集您的聊天内容</li>
+                <li>❌ 不收集您的浏览历史</li>
+                <li>❌ 不收集您的地理位置</li>
+                <li>❌ 不使用任何追踪技术或Cookie</li>
+            </ul>
+        </div>
+
+        <div class="section">
+            <h2>💾 信息的存储和使用</h2>
+            
+            <h3>存储位置</h3>
+            <p>所有数据均使用Chrome的<code>storage.local</code> API存储在您的本地浏览器中，不会上传到任何服务器。</p>
+            
+            <h3>使用目的</h3>
+            <ul>
+                <li>提供历史记录功能，方便您查看和重新使用之前复制的链接</li>
+                <li>保存您的个人设置，提供个性化的使用体验</li>
+                <li>统计使用数据（仅在本地显示，不上传）</li>
+            </ul>
+            
+            <h3>数据控制</h3>
+            <p>您可以随时:</p>
+            <ul>
+                <li>在扩展的popup界面中查看所有存储的数据</li>
+                <li>一键清空所有历史记录</li>
+                <li>修改个人设置</li>
+                <li>卸载扩展将自动删除所有本地数据</li>
+            </ul>
+        </div>
+
+        <div class="section">
+            <h2>🔐 权限说明</h2>
+            <p>本扩展请求的Chrome权限及其用途:</p>
+            
+            <h3>activeTab（活动标签页）</h3>
+            <p><strong>用途:</strong> 访问当前Telegram Web标签页，以便在页面中注入复制按钮和提取链接</p>
+            <p><strong>范围:</strong> 仅在用户主动访问Telegram网站时激活</p>
+            
+            <h3>storage（存储）</h3>
+            <p><strong>用途:</strong> 在本地存储复制历史和用户设置</p>
+            <p><strong>范围:</strong> 仅存储在本地浏览器，不上传</p>
+            
+            <h3>clipboardWrite（写入剪贴板）</h3>
+            <p><strong>用途:</strong> 将提取的链接复制到剪贴板</p>
+            <p><strong>范围:</strong> 仅在用户主动点击复制按钮时执行</p>
+            
+            <h3>contextMenus（右键菜单）</h3>
+            <p><strong>用途:</strong> 添加右键菜单选项，提供快捷复制功能</p>
+            <p><strong>范围:</strong> 仅在Telegram页面上显示</p>
+            
+            <h3>主机权限（Telegram网站）</h3>
+            <p><strong>用途:</strong> 在Telegram Web的所有版本上运行扩展</p>
+            <p><strong>范围:</strong> 仅限以下域名:</p>
+            <ul>
+                <li>web.telegram.org</li>
+                <li>webk.telegram.org</li>
+                <li>webz.telegram.org</li>
+            </ul>
+        </div>
+
+        <div class="section">
+            <h2>🛡️ 数据安全</h2>
+            <p>我们采取以下措施保护您的数据安全:</p>
+            <ul>
+                <li><strong>本地处理:</strong> 所有操作在您的设备本地完成，不涉及网络传输</li>
+                <li><strong>无服务器:</strong> 不建立任何后端服务器，无法收集用户数据</li>
+                <li><strong>开源透明:</strong> 代码公开可审计，任何人都可以验证我们的隐私承诺</li>
+                <li><strong>最小权限:</strong> 仅请求实现功能所必需的最小权限</li>
+            </ul>
+        </div>
+
+        <div class="section">
+            <h2>👥 第三方服务</h2>
+            <p>本扩展<strong>不使用</strong>任何第三方服务或分析工具，包括但不限于:</p>
+            <ul>
+                <li>不使用Google Analytics或其他统计工具</li>
+                <li>不集成任何广告服务</li>
+                <li>不连接任何外部API</li>
+                <li>不嵌入任何第三方脚本</li>
+            </ul>
+        </div>
+
+        <div class="section">
+            <h2>👶 儿童隐私</h2>
+            <p>本扩展不专门面向13岁以下的儿童。我们不会故意收集儿童的个人信息。如果您认为我们可能拥有来自13岁以下儿童的信息，请联系我们，我们将立即删除。</p>
+        </div>
+
+        <div class="section">
+            <h2>🔄 政策更新</h2>
+            <p>我们可能会不时更新本隐私政策。更新时，我们会:</p>
+            <ul>
+                <li>在页面顶部更新"最后更新"日期</li>
+                <li>在扩展更新说明中通知重大变更</li>
+                <li>保留变更历史记录供查询</li>
+            </ul>
+            <p>继续使用本扩展即表示您同意更新后的隐私政策。</p>
+        </div>
+
+        <div class="section">
+            <h2>📞 联系我们</h2>
+            <p>如果您对本隐私政策有任何疑问、意见或建议，请通过以下方式联系我们:</p>
+            <ul>
+                <li><span class="icon">🌐</span> 官方网站: <a href="https://te1egram.top" target="_blank">te1egram.top</a></li>
+                <li><span class="icon">💬</span> Telegram群组: <a href="https://t.me/tghelper" target="_blank">@tghelper</a></li>
+                <li><span class="icon">📧</span> 邮箱: support@te1egram.top</li>
+            </ul>
+        </div>
+
+        <div class="section">
+            <h2>⚖️ 法律条款</h2>
+            <p>本隐私政策受中华人民共和国法律管辖。如发生争议，双方应友好协商解决；协商不成的，任何一方可向我方所在地有管辖权的人民法院提起诉讼。</p>
+        </div>
+
+        <div class="section">
+            <h2>✅ 用户权利</h2>
+            <p>根据适用的数据保护法律，您享有以下权利:</p>
+            <ul>
+                <li><strong>访问权:</strong> 随时查看存储在本地的所有数据</li>
+                <li><strong>删除权:</strong> 随时清空历史记录或卸载扩展</li>
+                <li><strong>修改权:</strong> 随时修改个人设置</li>
+                <li><strong>导出权:</strong> 可以手动复制和保存历史记录</li>
+                <li><strong>撤回同意权:</strong> 可随时停止使用扩展</li>
+            </ul>
+        </div>
+
+        <footer>
+            <p>&copy; 2026 TG下载助手 版权所有</p>
+            <p>本隐私政策自发布之日起生效</p>
+        </footer>
+    </div>
+</body>
+</html>
